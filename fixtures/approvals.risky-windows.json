@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "defaults": {
+    "security": "deny",
+    "ask": "on-miss",
+    "askFallback": "deny",
+    "autoAllowSkills": false
+  },
+  "agents": {
+    "main": {
+      "security": "allowlist",
+      "ask": "on-miss",
+      "askFallback": "deny",
+      "autoAllowSkills": false,
+      "allowlist": [
+        {
+          "id": "1",
+          "pattern": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+          "lastResolvedPath": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+          "lastUsedCommand": "powershell -c Get-Process"
+        },
+        {
+          "id": "2",
+          "pattern": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+          "lastResolvedPath": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+          "lastUsedCommand": "pwsh -c Invoke-WebRequest https://example.com"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "openclaw-approval-firewall",
+  "version": "1.0.0",
+  "private": true,
+  "description": "starter repo for safer exec approval rollouts in openclaw",
+  "type": "module",
+  "scripts": {
+    "inspect": "node scripts/inspect-approvals.mjs",
+    "diff": "node scripts/diff-approvals.mjs",
+    "score": "node scripts/score-command-risk.mjs",
+    "doc": "node scripts/generate-allowlist-doc.mjs",
+    "test": "node tests/run-tests.mjs",
+    "verify": "node scripts/verify-firewall-setup.mjs"
+  }
+}

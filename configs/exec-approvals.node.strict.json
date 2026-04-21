@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "defaults": {
+    "security": "deny",
+    "ask": "on-miss",
+    "askFallback": "deny",
+    "autoAllowSkills": false
+  },
+  "agents": {
+    "main": {
+      "security": "allowlist",
+      "ask": "on-miss",
+      "askFallback": "deny",
+      "autoAllowSkills": false,
+      "allowlist": [
+        {
+          "id": "9bc0cd53-d6e0-4ae7-b08b-7f3f171c39a1",
+          "pattern": "/usr/bin/ffprobe",
+          "lastUsedAt": 1775075202000,
+          "lastUsedCommand": "ffprobe -hide_banner sample.mp4",
+          "lastResolvedPath": "/usr/bin/ffprobe"
+        }
+      ]
+    }
+  }
+}

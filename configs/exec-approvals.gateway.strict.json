@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "defaults": {
+    "security": "deny",
+    "ask": "on-miss",
+    "askFallback": "deny",
+    "autoAllowSkills": false
+  },
+  "agents": {
+    "main": {
+      "security": "allowlist",
+      "ask": "on-miss",
+      "askFallback": "deny",
+      "autoAllowSkills": false,
+      "allowlist": [
+        {
+          "id": "7aa7ec1d-93e8-4588-b6da-b2c9e2af1049",
+          "pattern": "/usr/bin/rg",
+          "lastUsedAt": 1775075200000,
+          "lastUsedCommand": "rg -n todo",
+          "lastResolvedPath": "/usr/bin/rg"
+        },
+        {
+          "id": "4ca7969f-7a4d-4471-8a44-c4a337d653f0",
+          "pattern": "/usr/bin/jq",
+          "lastUsedAt": 1775075201000,
+          "lastUsedCommand": "jq '.status'",
+          "lastResolvedPath": "/usr/bin/jq"
+        }
+      ]
+    }
+  }
+}

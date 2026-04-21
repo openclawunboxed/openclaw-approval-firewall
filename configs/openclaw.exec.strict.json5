@@ -1,0 +1,19 @@
+{
+  tools: {
+    exec: {
+      host: "gateway",
+      security: "allowlist",
+      ask: "on-miss",
+      strictInlineEval: true,
+      safeBins: ["cut", "head", "tail", "tr", "uniq", "wc"],
+      safeBinTrustedDirs: ["/bin", "/usr/bin", "/opt/homebrew/bin"],
+      safeBinProfiles: {
+        jq: {
+          minPositional: 0,
+          maxPositional: 0,
+          deniedFlags: ["-f", "--from-file", "-L", "--library-path", "--argfile", "--rawfile", "--slurpfile"]
+        }
+      }
+    }
+  }
+}

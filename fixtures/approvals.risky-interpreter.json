@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "defaults": {
+    "security": "deny",
+    "ask": "on-miss",
+    "askFallback": "deny",
+    "autoAllowSkills": false
+  },
+  "agents": {
+    "main": {
+      "security": "allowlist",
+      "ask": "on-miss",
+      "askFallback": "deny",
+      "autoAllowSkills": false,
+      "allowlist": [
+        {
+          "id": "1",
+          "pattern": "/usr/bin/python3",
+          "lastResolvedPath": "/usr/bin/python3",
+          "lastUsedCommand": "python3 -c 'print(1)'"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "defaults": {
+    "security": "full",
+    "ask": "off",
+    "askFallback": "full",
+    "autoAllowSkills": true
+  },
+  "agents": {
+    "main": {
+      "security": "allowlist",
+      "ask": "on-miss",
+      "askFallback": "full",
+      "autoAllowSkills": true,
+      "allowlist": [
+        {
+          "id": "1",
+          "pattern": "/bin/zsh",
+          "lastResolvedPath": "/bin/zsh",
+          "lastUsedCommand": "/bin/zsh -lc '/usr/bin/whoami'"
+        }
+      ]
+    }
+  }
+}

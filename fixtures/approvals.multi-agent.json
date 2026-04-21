@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "defaults": {
+    "security": "deny",
+    "ask": "on-miss",
+    "askFallback": "deny",
+    "autoAllowSkills": false
+  },
+  "agents": {
+    "research": {
+      "security": "allowlist",
+      "ask": "on-miss",
+      "askFallback": "deny",
+      "autoAllowSkills": false,
+      "allowlist": [
+        {
+          "id": "1",
+          "pattern": "/usr/bin/rg",
+          "lastResolvedPath": "/usr/bin/rg",
+          "lastUsedCommand": "rg -n todo"
+        },
+        {
+          "id": "2",
+          "pattern": "/usr/bin/jq",
+          "lastResolvedPath": "/usr/bin/jq",
+          "lastUsedCommand": "jq '.title'"
+        }
+      ]
+    },
+    "media": {
+      "security": "allowlist",
+      "ask": "on-miss",
+      "askFallback": "deny",
+      "autoAllowSkills": false,
+      "allowlist": [
+        {
+          "id": "3",
+          "pattern": "/usr/bin/ffprobe",
+          "lastResolvedPath": "/usr/bin/ffprobe",
+          "lastUsedCommand": "ffprobe -hide_banner sample.mp4"
+        },
+        {
+          "id": "4",
+          "pattern": "/usr/bin/ffmpeg",
+          "lastResolvedPath": "/usr/bin/ffmpeg",
+          "lastUsedCommand": "ffmpeg -i input.mp4 -vf scale=1280:720 output.mp4"
+        }
+      ]
+    },
+    "deploy": {
+      "security": "allowlist",
+      "ask": "on-miss",
+      "askFallback": "deny",
+      "autoAllowSkills": false,
+      "allowlist": []
+    }
+  }
+}
